@@ -24,7 +24,7 @@
 
     <div class="todo__content">
         <div class="section__title">
-            <h2>新規作成</h2>
+            <h2>新規作成（ここで変化をチェック）</h2>
         </div>
         <form class="create-form" action="/todos" method="post">
             @csrf
@@ -44,7 +44,8 @@
         <div class="section__title">
             <h2>Todo検索</h2>
         </div>
-        <form class="search-form">
+        <form class="search-form" action="/todos/search" method="get">
+            @csrf
             <div class="search-form__item">
                 <input class="search-form__item-input" type="text" />
                 <select class="search-form__item-select" name="category_id">
